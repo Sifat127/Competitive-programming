@@ -47,3 +47,4 @@ g++ -std=c++17 -O2 -o solution problem.cpp
 | 1   | 2026-12-19 | Arrays, strings, prefix sum, greedy, two pointers | 5 |
 | 2   | 2026-12-20 | Sliding window, sorting/greedy, binary search | 5 |
 | 3   | 2026-12-21 | Stack, queue, hashmap | 5 |
+| 4   | 2026-12-22 | Recursion, backtracking | 5 |
