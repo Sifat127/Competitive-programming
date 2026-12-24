@@ -48,3 +48,5 @@ g++ -std=c++17 -O2 -o solution problem.cpp
 | 2   | 2026-12-20 | Sliding window, sorting/greedy, binary search | 5 |
 | 3   | 2026-12-21 | Stack, queue, hashmap | 5 |
 | 4   | 2026-12-22 | Recursion, backtracking | 5 |
+| 5   | 2026-12-23 | Linked list, tree BFS/DFS, graph BFS | 5 |
+| 6   | 2026-12-24 | Dynamic programming basics (1D DP, coin change, LIS, knapsack) | 5 |
