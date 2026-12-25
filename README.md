@@ -50,3 +50,4 @@ g++ -std=c++17 -O2 -o solution problem.cpp
 | 4   | 2026-12-22 | Recursion, backtracking | 5 |
 | 5   | 2026-12-23 | Linked list, tree BFS/DFS, graph BFS | 5 |
 | 6   | 2026-12-24 | Dynamic programming basics (1D DP, coin change, LIS, knapsack) | 5 |
+| 7   | 2026-12-25 | Number theory basics (gcd/lcm, sieve, prime factorization, modular exponentiation & inverse) | 5 |
